@@ -1,0 +1,11 @@
+# Air Mouse (Clean Offline Edition) — Direct Dependencies
+# Supported Python versions: 3.12 - 3.13 (tested on Python 3.13.14; numpy==2.5.4 requires >=3.12)
+# For air-gapped installs, see requirements-lock/README.md
+
+opencv-python==5.0.0.93
+mediapipe==0.10.35
+numpy==2.5.4
+PyAutoGUI==0.9.54
+customtkinter==6.0.0
+pynput==1.8.2
+pillow==13.0.0

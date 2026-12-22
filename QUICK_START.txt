@@ -1,0 +1,65 @@
+============================================================
+  AIR MOUSE - QUICK START GUIDE
+  (For Mechanical Engineers & Sales Teams)
+============================================================
+
+Control your cursor, presentations, and 3D CAD models
+hands-free using your laptop webcam. Works 100% offline.
+
+
+3-STEP START
+------------
+1. Double-click  Start_Air_Mouse.bat
+   (If you received the standalone AirMouse folder,
+    double-click  AirMouse.exe  instead.)
+   - First time only: setup runs automatically (1-2 min).
+   - After that, Air Mouse opens straight away.
+
+2. Pick your Quick Mode at the top of the Controls tab:
+   - CAD Mode (Engineers) : full 3D Orbit, Pan, Zoom + guide lines
+   - Demo Mode (Sales)    : clean video feed + simple click/scroll
+
+3. Click  Start Tracking  and hold one hand in front of the camera.
+
+
+EVERYDAY SAFETY KEYS
+--------------------
+  F8                 Pause / Resume tracking
+  F12                Emergency Stop (immediately releases mouse)
+  Move to top-left   Built-in corner safety stop
+  Drop your hand     All held buttons & keys release automatically
+
+
+COMMON GESTURES
+---------------
+  Index Finger Point       Move Cursor
+  Thumb + Index Pinch      Left Click
+  Thumb + Middle Pinch     Right Click
+  Index + Middle Up        Scroll Up / Down (move hand up/down)
+  Four Fingers Up          Click & Hold (Drag)
+  Closed Fist              Pause / Resume
+
+  CAD Mode (Engineers) only:
+  Thumb + Ring Pinch       Orbit / Rotate (Middle Click & Hold)
+  Thumb + Pinky Pinch      Pan (Shift + Middle Hold)
+  Thumb + Pinky (Shaka)    Zoom (Ctrl + Middle Hold)
+
+
+QUICK TROUBLESHOOTING
+---------------------
+- "No webcam detected":
+    Close Teams/Zoom, try Camera 0 / 1 / 2 in the Controls tab,
+    and check Windows Settings -> Privacy -> Camera.
+
+- "Input Blocked" banner or IT security popup:
+    Your company security policy paused simulated mouse control.
+    Ask IT to check SECURITY_AND_IT_NOTES.md. Air Mouse keeps
+    running safely in Monitor-Only mode (never crashes).
+
+- Setup says offline packages are missing:
+    Ask IT or your team lead for the USB bundle prepared with
+    Prepare_Offline_USB.bat, or the standalone AirMouse.exe folder.
+
+- Need smoother or steadier pointer control?
+    Increase "Deadzone (px)" or "Cursor Smoothness" slightly.
+    Your preferences save automatically.

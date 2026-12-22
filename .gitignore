@@ -1,0 +1,67 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Secrets, tokens, and local user configuration overrides
+.env
+.env.*
+*.pem
+*.key
+config/user_config.json
+user_profile.json
+
+# Temporary logs, dumps, and test captures
+*.log
+logs/
+tmp/
+temp/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Local offline wheel cache
+requirements-lock/wheels/
+*.whl
+
+# Model and weight caches (ignore by default; allowlist intentionally vendored model)
+*.task
+*.tflite
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+.cache/
+
+# Intentionally vendored offline MediaPipe HandLandmarker model + checksum
+!models/hand_landmarker.task
+!models/SHA256SUMS.txt
